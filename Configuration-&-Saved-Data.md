@@ -48,5 +48,4 @@ Example `chest_sorter.dat`:
     }
 
 
-## Note:
-Always close the game or stop the server before editing .dat files manually.
+**Note:** Always close the game or stop the server before editing `.dat` files manually.
